@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <h1>Forms</h1>
+    <p>This is a simple form.</p>
+    <form action="/submit" method="post">
+
+        <fieldset>
+            <legend>Student Details</legend>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+      <br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required /><br />
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required /><br />
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required /><br />
+      </fieldset>
+
+    <fieldset>
+      <legend>Course Selection</legend>
+      <label for="course">Select a course:</label>
+      <select id="course" name="course" required>
+        <option value="">--Please choose an option--</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">JavaScript</option>
+      </select>
+      <br />
+    </fieldset>
+       
+        <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="male" name="gender" value="male" required />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required />
+            <label for="female">Female</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Interests</legend>
+            <input type="checkbox" id="reading" name="hobbies" value="reading" />
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="traveling" name="hobbies" value="traveling" />
+            <label for="traveling">Traveling</label>
+            <input type="checkbox" id="sports" name="hobbies" value="sports" />
+            <label for="sports">Sports</label>
+        </fieldset>
+
+         <label for="message">Message:</label>
+        <textarea id="message" name="message"></textarea>
+        <br />
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>
