@@ -1,0 +1,29 @@
+body {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  border: 5px solid black;
+}
+
+h1 {
+  color: blue;
+}
+
+.heading {
+  color: green;
+}
+
+.heading {
+  color: hotpink;
+}
+
+#title {
+  color: red;
+}
+/*
+  Specificity scores (inline, ID, class, element):
+  body        = 0, 0, 0, 1
+  h1          = 0, 0, 0, 1
+  .heading    = 0, 0, 1, 0
+  #title      = 0, 1, 0, 0
+  .box h1     = 0, 0, 1, 1
+*/
