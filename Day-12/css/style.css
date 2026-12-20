@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+section {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+:root {
+  --main: #1f3a5f;
+  --accent: #e8833a;
+  --text: #1a1a1a;
+  --light: #f4f7fb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--main);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background-color: var(--white);
+  border: 1px solid rgb(213, 220, 230);
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+}
+
+#main-title {
+  color: var(--main);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 0.3rem;
+}
+
+h1, h2, h3 {
+  font-family: "Montserrat", sans-serif;
+  color: var(--main);
+}
+nav a {
+  font-weight: bold;
+}
+
+nav a.active {
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: -2px;
+}
+
+footer {
+  color: hsl(215, 30%, 40%);
+  text-align: center;
+  padding: 1rem 0;
+}
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+main p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+#skills,
+#goals {
+  background-color: var(--white);
+  border: 1px solid rgb(213, 220, 230);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+.hero {
+  background-image: linear-gradient(rgba(31, 58, 95, 0.75), rgba(31, 58, 95, 0.75)),
+                    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 2rem 1.5rem;
+  border-radius: 8px;
+}
+
+.hero #main-title,
+.hero a {
+  color: var(--white);
+}
+
+.title {
+  color: #b45309;
+}
+
+.hero .title {
+  color: var(--accent);
+}
+
+.title {
+  color: #b45309;
+}
+
+.hero .title {
+  color: var(--accent);
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--black);
+  padding: 0.5em 1rem;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+  box-shadow: #be1b1b;
+}
+
+.btn:hover {
+  background-color: skyblue;
+  transform: scale(1.05);
+}
+
