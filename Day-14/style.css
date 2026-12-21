@@ -1,0 +1,96 @@
+.body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body {
+font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #5555a3;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar ul {
+  display: flex;
+  list-style:none;
+  gap: 25px;
+  
+}
+.navbar a{
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover{
+  color:rgb(0, 72, 255);
+}
+
+section {
+  padding: 50px;
+  min-height: 500px;
+}
+
+.content2{
+  background-color: lightgray;
+}
+
+.yellow {
+  width: 150px;
+  height: 150px;
+  background-color: yellow;
+  position: relative;
+  top: 50px;
+  left: 200px;
+}
+
+.green {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+.card{
+  width: 150px;
+  height: 150px;
+  background-color: aqua;
+  position: relative;  
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: blue;
+  width: 100px;
+  height: 100px;
+}
+html { scroll-behavior: smooth; }
+
+.back-top {
+position: fixed;
+right: 20px;
+bottom: 20px;
+background-color: purple;
+color: white;
+padding: 12px 18px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: bold;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+transition: 0.3s;
+}
+.back-top:hover {
+  background-color: blanchedalmond;
+  translateY:(-5px);
+}
