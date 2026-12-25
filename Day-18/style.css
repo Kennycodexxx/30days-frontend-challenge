@@ -1,0 +1,450 @@
+/* =====================================================
+   VARIABLES: change one here and the whole site updates
+   ===================================================== */
+:root {
+  /* palette */
+  --main: #1f3a5f;
+  --primary: #1f3a5f;
+  --primary-dark: #0b2a6b;
+  --primary-light: #2f5fd0;
+  --accent: #e8833a;
+  --accent-dark: #b45309;
+  --text: #1a1a1a;
+  --light: #f4f7fb;
+  --white: #ffffff;
+  --border: rgb(213, 220, 230);
+  --muted: hsl(215, 30%, 40%);
+  --focus: #ffd52e;
+
+  /* fonts */
+  --font-body: "Poppins", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+
+  /* shared effects */
+  --radius: 8px;
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.18);
+  --speed: 0.3s;
+}
+
+/* =====================================================
+   BASE
+   ===================================================== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text);
+  background-color: var(--light);
+}
+
+main {
+  padding: 1rem 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+main p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--primary);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+/* =====================================================
+   LINKS (hover, keyboard focus, pressed)
+   ===================================================== */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--speed) ease;
+}
+
+a:hover {
+  color: var(--primary-light);
+  text-decoration: underline;
+}
+
+a:active {
+  color: var(--primary-dark);
+}
+
+/* Clear outline for keyboard users. Never remove it without a replacement. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+audio:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: var(--primary-dark);
+}
+
+.navbar a {
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: var(--white);
+  text-decoration: none;
+  transition: background-color var(--speed) ease, transform var(--speed) ease;
+}
+
+.navbar a:hover {
+  background-color: var(--primary-light);
+  color: var(--white);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.navbar a:active {
+  background-color: var(--primary);
+  transform: translateY(0);
+}
+
+.navbar a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* The page you are on is highlighted */
+.navbar a[aria-current="page"] {
+  background-color: var(--primary-light);
+}
+
+/* Your name on the left; pushes the other links to the right */
+.navbar .brand {
+  margin-right: auto;
+  padding-left: 0;
+  font-weight: bold;
+}
+
+.navbar .brand:hover {
+  background-color: transparent;
+  transform: none;
+}
+
+nav a {
+  font-weight: bold;
+}
+
+/* =====================================================
+   BUTTONS (.btn link, form button)
+   ===================================================== */
+.btn,
+button[type="submit"] {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--text);
+  padding: 0.6em 1.2rem;
+  border: none;
+  border-radius: 25px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  /* transition lives on the NORMAL state so it animates both ways */
+  transition: background-color var(--speed) ease,
+              transform var(--speed) ease,
+              box-shadow var(--speed) ease;
+}
+
+.btn:hover,
+button[type="submit"]:hover {
+  background-color: var(--accent-dark);
+  color: var(--white);
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btn:focus-visible,
+button[type="submit"]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.btn:active,
+button[type="submit"]:active {
+  background-color: var(--primary-dark);
+  color: var(--white);
+  transform: translateY(0) scale(0.97);
+  box-shadow: var(--shadow);
+}
+
+/* =====================================================
+   CARDS (lift on hover)
+   ===================================================== */
+.card,
+#skills,
+#goals {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  box-shadow: var(--shadow);
+  transition: transform var(--speed) ease, box-shadow var(--speed) ease;
+}
+
+.card:hover,
+#skills:hover,
+#goals:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* =====================================================
+   HERO
+   ===================================================== */
+#main-title {
+  color: var(--primary);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 0.3rem;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(31, 58, 95, 0.75), rgba(31, 58, 95, 0.75)),
+                    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 2rem 1.5rem;
+  border-radius: var(--radius);
+}
+
+.hero #main-title,
+.hero a {
+  color: var(--white);
+}
+
+/* the Get in touch button keeps dark text on orange */
+.hero a.btn {
+  color: var(--text);
+}
+
+.hero a.btn:hover,
+.hero a.btn:active {
+  color: var(--white);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.hero .title {
+  color: var(--accent);
+}
+
+/* =====================================================
+   FORM
+   ===================================================== */
+label {
+  display: block;
+  margin: 0.75rem 0 0.25rem;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color var(--speed) ease, box-shadow var(--speed) ease;
+}
+
+input:hover,
+textarea:hover {
+  border-color: var(--primary-light);
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border-color: var(--primary-light);
+}
+
+textarea {
+  min-height: 8rem;
+}
+
+form button {
+  margin-top: 1rem;
+}
+
+/* Social links list on the contact page */
+.links {
+  padding-left: 1.25rem;
+}
+
+.links li {
+  margin-bottom: 0.4rem;
+}
+
+/* =====================================================
+   TABLE (education page)
+   ===================================================== */
+table {
+  border-collapse: collapse;
+  background-color: var(--white);
+}
+
+th,
+td {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+tbody tr {
+  transition: background-color var(--speed) ease;
+}
+
+tbody tr:hover {
+  background-color: var(--light);
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+footer {
+  color: var(--muted);
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* =====================================================
+   BACK-TO-TOP BUTTON
+   ===================================================== */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: var(--primary-dark);
+  color: var(--white);
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  transition: background-color var(--speed) ease,
+              transform var(--speed) ease,
+              box-shadow var(--speed) ease;
+}
+
+.back-to-top:hover {
+  background-color: var(--primary-light);
+  color: var(--white);
+  text-decoration: none;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.back-to-top:active {
+  background-color: var(--primary);
+  transform: translateY(0) scale(0.97);
+}
+
+/* =====================================================
+   GALLERY (grid, with hover zoom)
+   ===================================================== */
+.gallery {
+  display: grid;
+  /* as many 220px+ columns as will fit */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* crop to fill the cell without stretching */
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform var(--speed) ease, box-shadow var(--speed) ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Featured photo spans 2 columns only when there is room for 2 */
+@media (min-width: 600px) {
+  .gallery .featured {
+    grid-column: span 2;
+    object-position: center bottom; /* keep the glowing laptop in view */
+  }
+}
+
+/* =====================================================
+   RESPECT PEOPLE WHO TURN OFF MOTION
+   ===================================================== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
