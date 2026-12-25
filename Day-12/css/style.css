@@ -1,0 +1,237 @@
+:root {
+  --main: #1f3a5f;
+  --accent: #e8833a;
+  --text: #1a1a1a;
+  --light: #f4f7fb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--main);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background-color: var(--white);
+  border: 1px solid rgb(213, 220, 230);
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+}
+
+#main-title {
+  color: var(--main);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 0.3rem;
+}
+
+h1, h2, h3 {
+  font-family: "Montserrat", sans-serif;
+  color: var(--main);
+}
+nav a {
+  font-weight: bold;
+}
+
+nav a.active {
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: -2px;
+}
+
+footer {
+  color: hsl(215, 30%, 40%);
+  text-align: center;
+  padding: 1rem 0;
+}
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+main p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+#skills,
+#goals {
+  background-color: var(--white);
+  border: 1px solid rgb(213, 220, 230);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+.hero {
+  background-image: linear-gradient(rgba(31, 58, 95, 0.75), rgba(31, 58, 95, 0.75)),
+                    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 2rem 1.5rem;
+  border-radius: 8px;
+}
+
+.hero #main-title,
+.hero a {
+  color: var(--white);
+}
+
+.title {
+  color: #b45309;
+}
+
+.hero .title {
+  color: var(--accent);
+}
+
+.title {
+  color: #b45309;
+}
+
+.hero .title {
+  color: var(--accent);
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--accent);
+  color: var(--black);
+  padding: 0.5em 1rem;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+  box-shadow: #be1b1b;
+}
+
+.btn:hover {
+  background-color: skyblue;
+  transform: scale(1.05);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+/* Sticky navbar: scrolls until it reaches the top, then stays there */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: #0b2a6b;
+}
+
+.navbar a {
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  background-color: #2f5fd0;
+}
+
+/* The page you are on is highlighted */
+.navbar a[aria-current="page"] {
+  background-color: #2f5fd0;
+}
+
+/* Your name on the left; pushes the other links to the right */
+.navbar .brand {
+  margin-right: auto;
+  padding-left: 0;
+  font-weight: bold;
+}
+
+.navbar .brand:hover {
+  background-color: transparent;
+}
+
+/* Back-to-top button: stays in the bottom-right corner while you scroll */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background-color: #0b2a6b;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.back-to-top:hover {
+  background-color: #cbd0db;
+}
+
+.gallery {
+  display: grid;
+  /* Step 3 version (fixed 3 columns):
+     grid-template-columns: repeat(3, 1fr); */
+
+  /* Step 5 version: as many 220px+ columns as will fit */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;   /* crop to fill the cell without stretching */
+  border-radius: 8px;
+}
+
+/* Featured photo spans 2 columns, only when there is room for 2.
+   On a 1-column phone screen, span 2 would force an extra column
+   and cause sideways scrolling. */
+@media (min-width: 600px) {
+  .gallery .featured {
+    grid-column: span 2;
+    object-position: center bottom; /* keep the glowing laptop in view when the wide crop is short */
+  }
+}
