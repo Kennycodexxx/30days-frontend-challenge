@@ -1,0 +1,264 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0b0f1a;
+  --surface: #151b2e;
+  --primary: #6c5ce7;
+  --accent: #00d1ff;
+  --text: #eef1fb;
+  --muted: #a9b1c9;
+  --font-heading: "Montserrat", sans-serif;
+  --font-body: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ---------- Sticky navbar (Flexbox) ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background-color: var(--surface);
+}
+
+.navbar a {
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: var(--text);
+  transition: background-color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  background-color: var(--primary);
+}
+
+.navbar .brand {
+  margin-right: auto;
+  padding-left: 0;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.navbar .brand:hover {
+  background-color: transparent;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(11, 15, 26, 0.7), rgba(11, 15, 26, 0.7)),
+   url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 2rem;
+  margin: 0 0 16px;
+}
+
+.hero-text {
+  max-width: 520px;
+  margin: 0 auto 24px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--primary);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background-color: var(--accent);
+  color: var(--bg);
+  transform: scale(1.05);
+}
+
+.section {
+  padding: 48px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  scroll-margin-top: 70px;
+}
+
+.section-title {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  background-color: var(--surface);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.card-title {
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.contact-form label {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.field {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(0, 209, 255, 0.25);
+}
+
+.contact-form .btn {
+  margin-top: 16px;
+  align-self: flex-start;
+}
+
+.site-footer {
+  padding: 24px 0;
+  background-color: var(--surface);
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 120px 40px;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .navbar {
+    padding: 12px 40px;
+  }
+
+  .cards {
+    flex-direction: row;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery .featured {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding: 160px 40px;
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery img {
+    height: 240px;
+  }
+}
