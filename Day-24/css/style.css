@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: white;
+}
+
+h1 {
+    color: black;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.highlight {
+    color: rgb(25, 118, 225);
+    background-color: rgb(196, 16, 103);
+    padding: 15px;
+    border-radius: 8px;
+}
+.happy-mood {
+    background-color: #fff4c2;
+}
+
+.happy-mood h1 {
+    color: rgb(228, 153, 22);
+}
